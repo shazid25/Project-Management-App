@@ -1,0 +1,142 @@
+[
+  {
+    "username": "AliceJones",
+    "teamId": 1,
+    "profilePictureUrl": "p1.jpeg",
+    "email": "alicejones@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "BobSmith",
+    "teamId": 2,
+    "profilePictureUrl": "p2.jpeg",
+    "email": "bobsmith@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "CarolWhite",
+    "teamId": 3,
+    "profilePictureUrl": "p3.jpeg",
+    "email": "carolwhite@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "DaveBrown",
+    "teamId": 4,
+    "profilePictureUrl": "p4.jpeg",
+    "email": "davebrown@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "EveClark",
+    "teamId": 5,
+    "profilePictureUrl": "p5.jpeg",
+    "email": "eveclark@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "FrankWright",
+    "teamId": 1,
+    "profilePictureUrl": "p6.jpeg",
+    "email": "frankwright@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "GraceHall",
+    "teamId": 2,
+    "profilePictureUrl": "p7.jpeg",
+    "email": "gracehall@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "HenryAllen",
+    "teamId": 3,
+    "profilePictureUrl": "p8.jpeg",
+    "email": "henryallen@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "IdaMartin",
+    "teamId": 4,
+    "profilePictureUrl": "p9.jpeg",
+    "email": "idamartin@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "JohnDoe",
+    "teamId": 5,
+    "profilePictureUrl": "p10.jpeg",
+    "email": "johndoe@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "LauraAdams",
+    "teamId": 1,
+    "profilePictureUrl": "p11.jpeg",
+    "email": "lauraadams@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "NormanBates",
+    "teamId": 2,
+    "profilePictureUrl": "p12.jpeg",
+    "email": "normanbates@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "OliviaPace",
+    "teamId": 3,
+    "profilePictureUrl": "p13.jpeg",
+    "email": "oliviapace@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "PeterQuill",
+    "teamId": 4,
+    "profilePictureUrl": "p1.jpeg",
+    "email": "peterquill@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "QuincyAdams",
+    "teamId": 5,
+    "profilePictureUrl": "p2.jpeg",
+    "email": "quincyadams@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "RachelGreen",
+    "teamId": 1,
+    "profilePictureUrl": "p3.jpeg",
+    "email": "rachelgreen@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "SteveJobs",
+    "teamId": 2,
+    "profilePictureUrl": "p4.jpeg",
+    "email": "stevejobs@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "TinaFey",
+    "teamId": 3,
+    "profilePictureUrl": "p5.jpeg",
+    "email": "tinafey@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "UrsulaMonroe",
+    "teamId": 4,
+    "profilePictureUrl": "p6.jpeg",
+    "email": "ursulamonroe@example.com",
+    "password": "password123"
+  },
+  {
+    "username": "VictorHugo",
+    "teamId": 5,
+    "profilePictureUrl": "p7.jpeg",
+    "email": "victorhugo@example.com",
+    "password": "password123"
+  }
+]
